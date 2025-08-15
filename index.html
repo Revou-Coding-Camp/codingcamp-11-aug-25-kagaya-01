@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Homepage</title>
+  </head>
+  <body>
+    <nav>
+      <div id="profile-pic">
+        <img src="https://placehold.co/100x100" alt="" />
+      </div>
+      <ul>
+        <a href="#home"><li>Home</li></a>
+        <a href="#about-section"><li>Our Profile</li></a>
+        <a href="#home"><li>Portofolio</li></a>
+        <a href="#message-section"><li>Message Us</li></a>
+      </ul>
+    </nav>
+    <main>
+      <section id="home-section">
+        <header>
+          <h1>Hello Ahmad Ibrahim!</h1>
+        </header>
+        <br />
+        <h2>Description:</h2>
+        <p>
+          EcoNova Tech adalah perusahaan teknologi yang berfokus pada
+          pengembangan solusi ramah lingkungan untuk kehidupan modern. Kami
+          menggabungkan inovasi teknologi dengan prinsip keberlanjutan,
+          menciptakan produk yang efisien, hemat energi, dan berdampak positif
+          pada lingkungan.
+        </p>
+        <div id="home-container">
+            <div class="home-content">
+            <h2>Visi:</h2>
+            <p>
+            Menjadi pelopor teknologi hijau yang mengubah cara dunia berinteraksi
+            dengan lingkungan, demi masa depan yang lebih bersih dan
+            berkelanjutan.
+            </p>
+        </div>
+        <div class="home-content">
+            <h2>Misi:</h2>
+            <p>
+            Mengembangkan produk dan layanan yang mengurangi jejak karbon.
+            Mengedukasi masyarakat tentang pentingnya teknologi berkelanjutan.
+            Mendorong inovasi yang memadukan efisiensi, kualitas, dan ramah
+            lingkungan. Bermitra dengan komunitas global untuk menciptakan dampak
+            positif jangka panjang.
+            </p>
+        </div>
+        </div>
+      </section>
+      <hr />
+      <section id="about-section">
+        <header>
+          <h1>Our Headquarters:</h1>
+        </header>
+        <div id="abt-profile-container">
+          <div class="profile-content">
+            <img src="https://placehold.co/150x150" alt="" />
+            <h3>Josh</h3>
+          </div>
+          <div class="profile-content">
+            <img src="https://placehold.co/150x150" alt="" />
+            <h3>Andre</h3>
+          </div>
+          <div class="profile-content">
+            <img src="https://placehold.co/150x150" alt="" />
+            <h3>Makmul</h3>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <section id="message-section">
+        <header>
+          <h1>Message:</h1>
+        </header>
+        <div class="form-container">
+          <form id="message-form">
+            <!-- Nama -->
+            <div class="form-content">
+              <label for="nama">Nama:</label>
+              <input type="text" placeholder="Nama" id="nama" />
+            </div>
+            <!-- Tanggal Lahir -->
+            <div class="form-content">
+              <label for="">Tanggal Lahir:</label>
+              <input type="date" name="tanggal" id="tgl-lahir" />
+            </div>
+            <!-- Jenis Kelamin -->
+            <div class="form-content" id="form-gender">
+              <p>Jenis Kelamin:</p>
+              <!-- laki -->
+              <input type="radio" name="gender" value="laki-laki" />
+              <label for="gender">Laki-Laki</label>
+              <!-- perempuan -->
+              <input type="radio" name="gender" value="perempuan" />
+              <label for="gender"> Perempuan</label>
+            </div>
+            <!-- Pesan -->
+            <div class="form-content">
+              <label for="pesan">Pesan:</label>
+              <textarea name="pesan" id="pesan" rows="4" cols="50"></textarea>
+            </div>
+            <button onclick="submitForm()">Submit</button>
+          </form>
+          <div id="output-form"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy hibbanahmadibrahim 2025</p>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
