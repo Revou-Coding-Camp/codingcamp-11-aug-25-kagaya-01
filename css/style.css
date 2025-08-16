@@ -15,6 +15,7 @@ a{
     text-decoration: none;
 }
 
+
 body{
     background-color: rgb(39, 39, 39);
     font-family: Poppins, 'Courier New', Courier, monospace, sans-serif;
@@ -74,7 +75,7 @@ main {
     width: inherit;
     max-width: 100vw;
     min-height: 100vh;
-    grid-template-rows: 100vh auto auto;
+    grid-template-rows: auto auto auto;
 }
 
 header {
@@ -88,6 +89,10 @@ section{
 
 #home-section{
     min-height: 100vh;
+}
+
+#description-1{
+    margin-bottom: 1rem;
 }
 
 #home-container{
